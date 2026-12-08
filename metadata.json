@@ -1,0 +1,6 @@
+{
+  "name": "MG Wholesales",
+  "description": "Wholesale winter jackets and bulk apparel manufacturing storefront by Mustakim Globals, Mirpur-6, Dhaka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
