@@ -1,12 +1,12 @@
 import { ClothingCategory, GarmentSize, Order, Product, ProductReview, PromoCode } from '../types/store';
 
-export const HERO_BANNER_IMAGE = '/assets/images/hero_wholesale_jackets_1796713009004.jpg';
+export const HERO_BANNER_IMAGE = 'assets/images/hero_wholesale_jackets_1796713009004.jpg';
 
-const IMG_BLACK_UTILITY = '/assets/images/jacket_urban_utility_black_1796713007597.jpg';
-const IMG_TEAL_THERMAL = '/assets/images/jacket_classic_thermal_teal_1796713008580.jpg';
-const IMG_OLIVE_BONDED = '/assets/images/jacket_vortex_bonded_olive_1796713009678.jpg';
-const IMG_CRIMSON_BOMBER = '/assets/images/jacket_crimson_bomber_solid_1796713008943.jpg';
-const IMG_MULTICOLOR_NAVY = '/assets/images/jacket_multicolor_colorblock_1796713010371.jpg';
+const IMG_BLACK_UTILITY = 'assets/images/jacket_urban_utility_black_1796713007597.jpg';
+const IMG_TEAL_THERMAL = 'assets/images/jacket_classic_thermal_teal_1796713008580.jpg';
+const IMG_OLIVE_BONDED = 'assets/images/jacket_vortex_bonded_olive_1796713009678.jpg';
+const IMG_CRIMSON_BOMBER = 'assets/images/jacket_crimson_bomber_solid_1796713008943.jpg';
+const IMG_MULTICOLOR_NAVY = 'assets/images/jacket_multicolor_colorblock_1796713010371.jpg';
 
 export const HERO_SLIDES: {
   id: string;
